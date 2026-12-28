@@ -7664,7 +7664,7 @@ function sendPeriodicServerUpdate(flags, force) {
                     meshCoreObj.idletime = seconds;
                     meshCoreObjChanged();
                 });
-            } catch (ex) { sendConsoleText('Error getting idle time: ' + ex.toString());}
+            } catch (ex) { }
         }
 
         // Send available data right now
